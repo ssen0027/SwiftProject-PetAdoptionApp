@@ -1,0 +1,561 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 55;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		6D0ACBAB283DBE5400DF7BF2 /* FilterViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6D0ACBAA283DBE5400DF7BF2 /* FilterViewController.swift */; };
+		6D205367282A78E50022BAFA /* MessageKit in Frameworks */ = {isa = PBXBuildFile; productRef = 6D205366282A78E50022BAFA /* MessageKit */; };
+		6D20536A282A793C0022BAFA /* Channel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6D205369282A793C0022BAFA /* Channel.swift */; };
+		6D20536C282A7ACA0022BAFA /* Sender.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6D20536B282A7ACA0022BAFA /* Sender.swift */; };
+		6D20536E282A7B750022BAFA /* ChatMessage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6D20536D282A7B750022BAFA /* ChatMessage.swift */; };
+		6D205370282A7EA30022BAFA /* ChannelsTableViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6D20536F282A7EA30022BAFA /* ChannelsTableViewController.swift */; };
+		6D205372282AC5630022BAFA /* ChatMessagesViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6D205371282AC5630022BAFA /* ChatMessagesViewController.swift */; };
+		6D255D562840C8780001B461 /* HomeViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6D255D552840C8780001B461 /* HomeViewController.swift */; };
+		6D6BF3E02817F94B000EB4CC /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6D6BF3DF2817F94B000EB4CC /* AppDelegate.swift */; };
+		6D6BF3E22817F94B000EB4CC /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6D6BF3E12817F94B000EB4CC /* SceneDelegate.swift */; };
+		6D6BF3E72817F94B000EB4CC /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 6D6BF3E52817F94B000EB4CC /* Main.storyboard */; };
+		6D6BF3E92817F94D000EB4CC /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 6D6BF3E82817F94D000EB4CC /* Assets.xcassets */; };
+		6D6BF3EC2817F94D000EB4CC /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 6D6BF3EA2817F94D000EB4CC /* LaunchScreen.storyboard */; };
+		6D6BF3F428181C4D000EB4CC /* SigninViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6D6BF3F328181C4D000EB4CC /* SigninViewController.swift */; };
+		6D6BF3F6281830D1000EB4CC /* CreateAccountViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6D6BF3F5281830D1000EB4CC /* CreateAccountViewController.swift */; };
+		6D6BF3FF2818364D000EB4CC /* GoogleService-Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = 6D6BF3FE2818364D000EB4CC /* GoogleService-Info.plist */; };
+		6D6BF40128183D96000EB4CC /* MulticastDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6D6BF40028183D96000EB4CC /* MulticastDelegate.swift */; };
+		6D6BF40328183DCD000EB4CC /* DatabaseProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6D6BF40228183DCD000EB4CC /* DatabaseProtocol.swift */; };
+		6D6BF40A28184900000EB4CC /* UIViewController-ssen0027.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6D6BF40928184900000EB4CC /* UIViewController-ssen0027.swift */; };
+		6D6BF40E2818732F000EB4CC /* ProfileViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6D6BF40D2818732F000EB4CC /* ProfileViewController.swift */; };
+		6D6BF41028187369000EB4CC /* ProfileChangeDetailsViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6D6BF40F28187368000EB4CC /* ProfileChangeDetailsViewController.swift */; };
+		6D83801528210EEA00E3136A /* RehomeTableViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6D83801428210EEA00E3136A /* RehomeTableViewController.swift */; };
+		6D8380192821129100E3136A /* Pet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6D8380182821129100E3136A /* Pet.swift */; };
+		6D83801B282132A400E3136A /* RehomeNewPetViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6D83801A282132A400E3136A /* RehomeNewPetViewController.swift */; };
+		6D83801F28220C1100E3136A /* User.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6D83801E28220C1000E3136A /* User.swift */; };
+		6D83802328220CD200E3136A /* FirebaseController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6D83802228220CD200E3136A /* FirebaseController.swift */; };
+		6D8A07B6283BEC3500BA2CCB /* MapViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6D8A07B5283BEC3500BA2CCB /* MapViewController.swift */; };
+		6DC867C2283204BE00D59B4F /* AdoptTableViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6DC867C1283204BE00D59B4F /* AdoptTableViewController.swift */; };
+		6DC867C42832088F00D59B4F /* AdoptTableViewCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6DC867C32832088F00D59B4F /* AdoptTableViewCell.swift */; };
+		6DC867CA2832413200D59B4F /* FirebaseAuth in Frameworks */ = {isa = PBXBuildFile; productRef = 6DC867C92832413200D59B4F /* FirebaseAuth */; };
+		6DC867CC2832413200D59B4F /* FirebaseFirestore in Frameworks */ = {isa = PBXBuildFile; productRef = 6DC867CB2832413200D59B4F /* FirebaseFirestore */; };
+		6DC867CE2832413200D59B4F /* FirebaseFirestoreSwift in Frameworks */ = {isa = PBXBuildFile; productRef = 6DC867CD2832413200D59B4F /* FirebaseFirestoreSwift */; };
+		6DC867D02832413200D59B4F /* FirebaseStorage in Frameworks */ = {isa = PBXBuildFile; productRef = 6DC867CF2832413200D59B4F /* FirebaseStorage */; };
+		6DC867D228328A1000D59B4F /* MoreInformationViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6DC867D128328A1000D59B4F /* MoreInformationViewController.swift */; };
+		6DE4C4E2283B7A040021153C /* ChannelsTableViewCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6DE4C4E1283B7A040021153C /* ChannelsTableViewCell.swift */; };
+		6DE7294D2833873B00398D4C /* FavouritedTableViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6DE7294C2833873B00398D4C /* FavouritedTableViewController.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		6D0ACBAA283DBE5400DF7BF2 /* FilterViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FilterViewController.swift; sourceTree = "<group>"; };
+		6D205369282A793C0022BAFA /* Channel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Channel.swift; sourceTree = "<group>"; };
+		6D20536B282A7ACA0022BAFA /* Sender.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sender.swift; sourceTree = "<group>"; };
+		6D20536D282A7B750022BAFA /* ChatMessage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChatMessage.swift; sourceTree = "<group>"; };
+		6D20536F282A7EA30022BAFA /* ChannelsTableViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChannelsTableViewController.swift; sourceTree = "<group>"; };
+		6D205371282AC5630022BAFA /* ChatMessagesViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChatMessagesViewController.swift; sourceTree = "<group>"; };
+		6D255D552840C8780001B461 /* HomeViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeViewController.swift; sourceTree = "<group>"; };
+		6D6BF3DC2817F94B000EB4CC /* SandySeng-A4-FinalApplication.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "SandySeng-A4-FinalApplication.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		6D6BF3DF2817F94B000EB4CC /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		6D6BF3E12817F94B000EB4CC /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
+		6D6BF3E62817F94B000EB4CC /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		6D6BF3E82817F94D000EB4CC /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		6D6BF3EB2817F94D000EB4CC /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		6D6BF3ED2817F94D000EB4CC /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		6D6BF3F328181C4D000EB4CC /* SigninViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SigninViewController.swift; sourceTree = "<group>"; };
+		6D6BF3F5281830D1000EB4CC /* CreateAccountViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CreateAccountViewController.swift; sourceTree = "<group>"; };
+		6D6BF3FE2818364D000EB4CC /* GoogleService-Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; path = "GoogleService-Info.plist"; sourceTree = "<group>"; };
+		6D6BF40028183D96000EB4CC /* MulticastDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MulticastDelegate.swift; sourceTree = "<group>"; };
+		6D6BF40228183DCD000EB4CC /* DatabaseProtocol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DatabaseProtocol.swift; sourceTree = "<group>"; };
+		6D6BF40928184900000EB4CC /* UIViewController-ssen0027.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "UIViewController-ssen0027.swift"; sourceTree = "<group>"; };
+		6D6BF40D2818732F000EB4CC /* ProfileViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileViewController.swift; sourceTree = "<group>"; };
+		6D6BF40F28187368000EB4CC /* ProfileChangeDetailsViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileChangeDetailsViewController.swift; sourceTree = "<group>"; };
+		6D83801428210EEA00E3136A /* RehomeTableViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RehomeTableViewController.swift; sourceTree = "<group>"; };
+		6D8380182821129100E3136A /* Pet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Pet.swift; sourceTree = "<group>"; };
+		6D83801A282132A400E3136A /* RehomeNewPetViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RehomeNewPetViewController.swift; sourceTree = "<group>"; };
+		6D83801E28220C1000E3136A /* User.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = User.swift; sourceTree = "<group>"; };
+		6D83802228220CD200E3136A /* FirebaseController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FirebaseController.swift; sourceTree = "<group>"; };
+		6D8A07B5283BEC3500BA2CCB /* MapViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MapViewController.swift; sourceTree = "<group>"; };
+		6DC867C1283204BE00D59B4F /* AdoptTableViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdoptTableViewController.swift; sourceTree = "<group>"; };
+		6DC867C32832088F00D59B4F /* AdoptTableViewCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdoptTableViewCell.swift; sourceTree = "<group>"; };
+		6DC867D128328A1000D59B4F /* MoreInformationViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MoreInformationViewController.swift; sourceTree = "<group>"; };
+		6DE4C4E1283B7A040021153C /* ChannelsTableViewCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChannelsTableViewCell.swift; sourceTree = "<group>"; };
+		6DE7294C2833873B00398D4C /* FavouritedTableViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FavouritedTableViewController.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		6D6BF3D92817F94B000EB4CC /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6D205367282A78E50022BAFA /* MessageKit in Frameworks */,
+				6DC867CA2832413200D59B4F /* FirebaseAuth in Frameworks */,
+				6DC867CC2832413200D59B4F /* FirebaseFirestore in Frameworks */,
+				6DC867D02832413200D59B4F /* FirebaseStorage in Frameworks */,
+				6DC867CE2832413200D59B4F /* FirebaseFirestoreSwift in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		6D205368282A79130022BAFA /* MessageKit */ = {
+			isa = PBXGroup;
+			children = (
+				6D205369282A793C0022BAFA /* Channel.swift */,
+				6D20536B282A7ACA0022BAFA /* Sender.swift */,
+				6D20536D282A7B750022BAFA /* ChatMessage.swift */,
+			);
+			path = MessageKit;
+			sourceTree = "<group>";
+		};
+		6D6BF3D32817F94A000EB4CC = {
+			isa = PBXGroup;
+			children = (
+				6D6BF3DE2817F94B000EB4CC /* SandySeng-A4-FinalApplication */,
+				6D6BF3DD2817F94B000EB4CC /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		6D6BF3DD2817F94B000EB4CC /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				6D6BF3DC2817F94B000EB4CC /* SandySeng-A4-FinalApplication.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		6D6BF3DE2817F94B000EB4CC /* SandySeng-A4-FinalApplication */ = {
+			isa = PBXGroup;
+			children = (
+				6D205368282A79130022BAFA /* MessageKit */,
+				6D6BF40428183DD9000EB4CC /* Database */,
+				6D6BF3DF2817F94B000EB4CC /* AppDelegate.swift */,
+				6D6BF3E12817F94B000EB4CC /* SceneDelegate.swift */,
+				6D6BF3E52817F94B000EB4CC /* Main.storyboard */,
+				6D6BF3E82817F94D000EB4CC /* Assets.xcassets */,
+				6D6BF3EA2817F94D000EB4CC /* LaunchScreen.storyboard */,
+				6D6BF3ED2817F94D000EB4CC /* Info.plist */,
+				6D6BF3FE2818364D000EB4CC /* GoogleService-Info.plist */,
+				6D8380182821129100E3136A /* Pet.swift */,
+				6D83801E28220C1000E3136A /* User.swift */,
+				6D6BF40928184900000EB4CC /* UIViewController-ssen0027.swift */,
+				6DE4C4E3283B7A280021153C /* TableViewCells */,
+				6DE4C4E5283B7A5B0021153C /* ViewControllers */,
+			);
+			path = "SandySeng-A4-FinalApplication";
+			sourceTree = "<group>";
+		};
+		6D6BF40428183DD9000EB4CC /* Database */ = {
+			isa = PBXGroup;
+			children = (
+				6D6BF40028183D96000EB4CC /* MulticastDelegate.swift */,
+				6D6BF40228183DCD000EB4CC /* DatabaseProtocol.swift */,
+				6D83802228220CD200E3136A /* FirebaseController.swift */,
+			);
+			path = Database;
+			sourceTree = "<group>";
+		};
+		6DE4C4E3283B7A280021153C /* TableViewCells */ = {
+			isa = PBXGroup;
+			children = (
+				6DC867C32832088F00D59B4F /* AdoptTableViewCell.swift */,
+				6DE4C4E1283B7A040021153C /* ChannelsTableViewCell.swift */,
+			);
+			path = TableViewCells;
+			sourceTree = "<group>";
+		};
+		6DE4C4E5283B7A5B0021153C /* ViewControllers */ = {
+			isa = PBXGroup;
+			children = (
+				6D6BF3F328181C4D000EB4CC /* SigninViewController.swift */,
+				6D6BF3F5281830D1000EB4CC /* CreateAccountViewController.swift */,
+				6D255D552840C8780001B461 /* HomeViewController.swift */,
+				6D6BF40D2818732F000EB4CC /* ProfileViewController.swift */,
+				6D6BF40F28187368000EB4CC /* ProfileChangeDetailsViewController.swift */,
+				6D83801428210EEA00E3136A /* RehomeTableViewController.swift */,
+				6D83801A282132A400E3136A /* RehomeNewPetViewController.swift */,
+				6D20536F282A7EA30022BAFA /* ChannelsTableViewController.swift */,
+				6D205371282AC5630022BAFA /* ChatMessagesViewController.swift */,
+				6DC867C1283204BE00D59B4F /* AdoptTableViewController.swift */,
+				6DE7294C2833873B00398D4C /* FavouritedTableViewController.swift */,
+				6DC867D128328A1000D59B4F /* MoreInformationViewController.swift */,
+				6D8A07B5283BEC3500BA2CCB /* MapViewController.swift */,
+				6D0ACBAA283DBE5400DF7BF2 /* FilterViewController.swift */,
+			);
+			path = ViewControllers;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		6D6BF3DB2817F94B000EB4CC /* SandySeng-A4-FinalApplication */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 6D6BF3F02817F94D000EB4CC /* Build configuration list for PBXNativeTarget "SandySeng-A4-FinalApplication" */;
+			buildPhases = (
+				6D6BF3D82817F94B000EB4CC /* Sources */,
+				6D6BF3D92817F94B000EB4CC /* Frameworks */,
+				6D6BF3DA2817F94B000EB4CC /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "SandySeng-A4-FinalApplication";
+			packageProductDependencies = (
+				6D205366282A78E50022BAFA /* MessageKit */,
+				6DC867C92832413200D59B4F /* FirebaseAuth */,
+				6DC867CB2832413200D59B4F /* FirebaseFirestore */,
+				6DC867CD2832413200D59B4F /* FirebaseFirestoreSwift */,
+				6DC867CF2832413200D59B4F /* FirebaseStorage */,
+			);
+			productName = "SandySeng-A4-FinalApplication";
+			productReference = 6D6BF3DC2817F94B000EB4CC /* SandySeng-A4-FinalApplication.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		6D6BF3D42817F94A000EB4CC /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1330;
+				LastUpgradeCheck = 1330;
+				TargetAttributes = {
+					6D6BF3DB2817F94B000EB4CC = {
+						CreatedOnToolsVersion = 13.3.1;
+					};
+				};
+			};
+			buildConfigurationList = 6D6BF3D72817F94A000EB4CC /* Build configuration list for PBXProject "SandySeng-A4-FinalApplication" */;
+			compatibilityVersion = "Xcode 13.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 6D6BF3D32817F94A000EB4CC;
+			packageReferences = (
+				6D205365282A78E40022BAFA /* XCRemoteSwiftPackageReference "MessageKit" */,
+				6DC867C82832413200D59B4F /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */,
+			);
+			productRefGroup = 6D6BF3DD2817F94B000EB4CC /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				6D6BF3DB2817F94B000EB4CC /* SandySeng-A4-FinalApplication */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		6D6BF3DA2817F94B000EB4CC /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6D6BF3EC2817F94D000EB4CC /* LaunchScreen.storyboard in Resources */,
+				6D6BF3FF2818364D000EB4CC /* GoogleService-Info.plist in Resources */,
+				6D6BF3E92817F94D000EB4CC /* Assets.xcassets in Resources */,
+				6D6BF3E72817F94B000EB4CC /* Main.storyboard in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		6D6BF3D82817F94B000EB4CC /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6D6BF3F6281830D1000EB4CC /* CreateAccountViewController.swift in Sources */,
+				6D205370282A7EA30022BAFA /* ChannelsTableViewController.swift in Sources */,
+				6D83801528210EEA00E3136A /* RehomeTableViewController.swift in Sources */,
+				6D6BF3F428181C4D000EB4CC /* SigninViewController.swift in Sources */,
+				6D20536C282A7ACA0022BAFA /* Sender.swift in Sources */,
+				6D6BF41028187369000EB4CC /* ProfileChangeDetailsViewController.swift in Sources */,
+				6DC867D228328A1000D59B4F /* MoreInformationViewController.swift in Sources */,
+				6D83801F28220C1100E3136A /* User.swift in Sources */,
+				6D6BF3E02817F94B000EB4CC /* AppDelegate.swift in Sources */,
+				6D20536A282A793C0022BAFA /* Channel.swift in Sources */,
+				6D83802328220CD200E3136A /* FirebaseController.swift in Sources */,
+				6D6BF40E2818732F000EB4CC /* ProfileViewController.swift in Sources */,
+				6D6BF3E22817F94B000EB4CC /* SceneDelegate.swift in Sources */,
+				6D20536E282A7B750022BAFA /* ChatMessage.swift in Sources */,
+				6D255D562840C8780001B461 /* HomeViewController.swift in Sources */,
+				6D6BF40A28184900000EB4CC /* UIViewController-ssen0027.swift in Sources */,
+				6DE4C4E2283B7A040021153C /* ChannelsTableViewCell.swift in Sources */,
+				6DE7294D2833873B00398D4C /* FavouritedTableViewController.swift in Sources */,
+				6DC867C2283204BE00D59B4F /* AdoptTableViewController.swift in Sources */,
+				6DC867C42832088F00D59B4F /* AdoptTableViewCell.swift in Sources */,
+				6D83801B282132A400E3136A /* RehomeNewPetViewController.swift in Sources */,
+				6D0ACBAB283DBE5400DF7BF2 /* FilterViewController.swift in Sources */,
+				6D8A07B6283BEC3500BA2CCB /* MapViewController.swift in Sources */,
+				6D6BF40128183D96000EB4CC /* MulticastDelegate.swift in Sources */,
+				6D8380192821129100E3136A /* Pet.swift in Sources */,
+				6D6BF40328183DCD000EB4CC /* DatabaseProtocol.swift in Sources */,
+				6D205372282AC5630022BAFA /* ChatMessagesViewController.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXVariantGroup section */
+		6D6BF3E52817F94B000EB4CC /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				6D6BF3E62817F94B000EB4CC /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+		6D6BF3EA2817F94D000EB4CC /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				6D6BF3EB2817F94D000EB4CC /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		6D6BF3EE2817F94D000EB4CC /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++17";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.4;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		6D6BF3EF2817F94D000EB4CC /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++17";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.4;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		6D6BF3F12817F94D000EB4CC /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "SandySeng-A4-FinalApplication/Info.plist";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "edu.monash.SandySeng-A4-FinalApplication";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		6D6BF3F22817F94D000EB4CC /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "SandySeng-A4-FinalApplication/Info.plist";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "edu.monash.SandySeng-A4-FinalApplication";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		6D6BF3D72817F94A000EB4CC /* Build configuration list for PBXProject "SandySeng-A4-FinalApplication" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6D6BF3EE2817F94D000EB4CC /* Debug */,
+				6D6BF3EF2817F94D000EB4CC /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		6D6BF3F02817F94D000EB4CC /* Build configuration list for PBXNativeTarget "SandySeng-A4-FinalApplication" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6D6BF3F12817F94D000EB4CC /* Debug */,
+				6D6BF3F22817F94D000EB4CC /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		6D205365282A78E40022BAFA /* XCRemoteSwiftPackageReference "MessageKit" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/MessageKit/MessageKit";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 3.0.0;
+			};
+		};
+		6DC867C82832413200D59B4F /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/firebase/firebase-ios-sdk.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 9.0.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		6D205366282A78E50022BAFA /* MessageKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 6D205365282A78E40022BAFA /* XCRemoteSwiftPackageReference "MessageKit" */;
+			productName = MessageKit;
+		};
+		6DC867C92832413200D59B4F /* FirebaseAuth */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 6DC867C82832413200D59B4F /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAuth;
+		};
+		6DC867CB2832413200D59B4F /* FirebaseFirestore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 6DC867C82832413200D59B4F /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseFirestore;
+		};
+		6DC867CD2832413200D59B4F /* FirebaseFirestoreSwift */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 6DC867C82832413200D59B4F /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseFirestoreSwift;
+		};
+		6DC867CF2832413200D59B4F /* FirebaseStorage */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 6DC867C82832413200D59B4F /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseStorage;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 6D6BF3D42817F94A000EB4CC /* Project object */;
+}
